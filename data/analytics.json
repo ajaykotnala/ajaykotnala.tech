@@ -1,23 +1,23 @@
 {
-  "updatedAt": "2026-11-29T04:27:02.939Z",
+  "updatedAt": "2026-12-01T08:02:27.889Z",
   "source": "cloudflare-web-analytics",
   "siteTag": "account-wide",
   "totals": {
-    "pageViews": 185,
-    "visits": 84
+    "pageViews": 186,
+    "visits": 85
   },
   "windows": {
     "last24h": {
-      "pageViews": 0,
-      "visits": 0
+      "pageViews": 1,
+      "visits": 1
     },
     "last7d": {
-      "pageViews": 4,
-      "visits": 4
+      "pageViews": 5,
+      "visits": 5
     },
     "last30d": {
-      "pageViews": 10,
-      "visits": 10
+      "pageViews": 11,
+      "visits": 11
     }
   },
   "daily": {
@@ -228,6 +228,10 @@
     "2026-11-26": {
       "pageViews": 3,
       "visits": 3
+    },
+    "2026-12-01": {
+      "pageViews": 1,
+      "visits": 1
     }
   }
 }
