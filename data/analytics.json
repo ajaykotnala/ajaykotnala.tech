@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T23:48:45.671Z",
+  "updatedAt": "2026-12-19T02:59:00.438Z",
   "source": "cloudflare-web-analytics",
   "siteTag": "account-wide",
   "totals": {
@@ -16,8 +16,8 @@
       "visits": 0
     },
     "last30d": {
-      "pageViews": 16,
-      "visits": 15
+      "pageViews": 15,
+      "visits": 14
     }
   },
   "daily": {
